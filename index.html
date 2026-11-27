@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#090d0f" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'none'; connect-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Workout For Me — Hands-Free Camera Rep Tracking, BYOK AI Coach &amp; Private Friends for iPhone</title>
+    <meta
+      name="description"
+      content="Prop up your iPhone and own every set. On-device camera rep tracking across 66 exercises, structured plans and PR stats, a bring-your-own-key and MCP AI Coach, and private end-to-end encrypted Friends."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Workout For Me — Prop up your iPhone. Own every set." />
+    <meta
+      property="og:description"
+      content="Hands-free on-device camera rep tracking across 66 exercises, structured plans and stats, BYOK + MCP AI Coach, and private encrypted Friends. Camera video stays on your device."
+    />
+    <meta
+      property="og:image"
+      content="https://workoutforme.app/media/squat-studio.webp"
+    />
+    <meta property="og:image:alt" content="Athletic man in a dark sweatshirt and sweatpants performing a bodyweight squat with an illustrated pose overlay" />
+    <link rel="canonical" href="https://workoutforme.app/" />
+    <link rel="icon" href="/workout-for-me.png?v=2" />
+    <link rel="preload" href="/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/workout.css?v=2" />
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="#top" aria-label="Workout For Me home">
+          <img src="/workout-for-me.png?v=2" width="40" height="40" alt="" />
+          <span>Workout For Me</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#exercises">66 Exercises</a>
+          <a href="#screens">Screens</a>
+          <a href="#preview">Live Demo</a>
+          <a href="#ai-coach">AI Coach</a>
+          <a href="#friends">Friends</a>
+          <a href="#plans">Pricing</a>
+        </nav>
+        <a class="button nav-button" href="#preview">
+          <span class="play" aria-hidden="true"></span>Try Demo
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero-band" aria-labelledby="hero-title">
+        <div class="wrap hero">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>On-Device Camera Rep Tracking · iPhone
+            </p>
+            <h1 id="hero-title">PROP UP YOUR IPHONE.<br /><em>OWN EVERY SET.</em></h1>
+            <p class="hero-desc">
+              Hands-free on-device camera rep counting across <strong>66 exercises</strong>, built-in structured
+              programming and PR stats, a bring-your-own-key + MCP AI Coach, and private end-to-end encrypted Friends.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#preview">
+                <span class="play" aria-hidden="true"></span>Try Interactive Preview
+              </a>
+              <a class="button outline" href="#exercises">Explore the 66 Exercises</a>
+              <a class="text-link" href="#launch">Launch Updates</a>
+            </div>
+            <ul class="hero-trust" aria-label="Core guarantees">
+              <li>Camera video stays on your device</li>
+              <li>No account required to train</li>
+              <li>Free &amp; Pro · Adults 18+</li>
+            </ul>
+          </div>
+
+          <figure class="hero-frame" aria-label="Bodyweight squat with illustrated on-device pose tracking overlay">
+            <div class="athlete">
+              <picture>
+                <source media="(max-width: 520px)" srcset="/media/squat-studio-small.webp?v=2" />
+                <img
+                  src="/media/squat-studio.webp?v=2"
+                  width="1122"
+                  height="1402"
+                  alt="An athletic man in a charcoal sweatshirt and gray sweatpants holding the bottom of a bodyweight squat in a training studio with an illustrated pose skeleton overlay."
+                  fetchpriority="high"
+                />
+              </picture>
+              <svg
+                class="pose-overlay"
+                viewBox="0 0 1122 1402"
+                preserveAspectRatio="xMidYMid slice"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <g class="bones" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M245 550 435 552 618 535 795 838 582 872 700 1138 618 1200"></path>
+                  <path class="far-bone" d="M618 535 665 805 475 845 592 1085"></path>
+                </g>
+                <g class="joints">
+                  <circle cx="245" cy="550" r="8" />
+                  <circle cx="435" cy="552" r="8" />
+                  <circle cx="618" cy="535" r="10" />
+                  <circle cx="795" cy="838" r="10" />
+                  <circle cx="582" cy="872" r="10" />
+                  <circle cx="700" cy="1138" r="8" />
+                  <circle cx="618" cy="1200" r="7" />
+                </g>
+              </svg>
+              <span class="sample-frame">
+                <span class="record-mark" aria-hidden="true"></span>On-Device Pose · Sample Frame
+              </span>
+              <span class="corner tl" aria-hidden="true"></span>
+              <span class="corner tr" aria-hidden="true"></span>
+              <span class="corner bl" aria-hidden="true"></span>
+              <span class="corner br" aria-hidden="true"></span>
+              <div class="hero-hud-chip" aria-hidden="true">
+                <span>Eccentric 2.0 s</span>
+                <i></i>
+                <span>Concentric 1.0 s</span>
+                <i></i>
+                <span>Tap −1 / +1 anytime</span>
+              </div>
+            </div>
+            <figcaption>
+              <div>
+                <small>Camera Tracking (Beta)</small>
+                <strong>Bodyweight Squat</strong>
+              </div>
+              <div class="frame-reps">
+                <span class="rep-marks" aria-hidden="true"><i></i><i></i><i></i></span>
+                <b>03</b>
+                <small>Reps</small>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5-PILLAR VALUE STRIP -->
+      <div class="pillar-strip" aria-label="Five product pillars">
+        <div class="wrap pillar-strip-grid">
+          <a class="pillar-pill" href="#exercises">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <div>
+              <strong>66 Camera Exercises</strong>
+              <span>Beta tracking + custom tap log</span>
+            </div>
+          </a>
+          <a class="pillar-pill" href="#screens">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="3" />
+              <path d="M8 15v-3m4 3V9m4 6v-5" />
+            </svg>
+            <div>
+              <strong>Plans, Supersets &amp; PRs</strong>
+              <span>8-week volume, CSV &amp; JSON</span>
+            </div>
+          </a>
+          <a class="pillar-pill" href="#ai-coach">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m12 3 1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7Z" />
+              <path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z" />
+            </svg>
+            <div>
+              <strong>BYOK + MCP AI Coach</strong>
+              <span>ChatGPT, Claude &amp; Gemini</span>
+            </div>
+          </a>
+          <a class="pillar-pill" href="#friends">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="9" r="3" />
+              <circle cx="16.5" cy="10" r="2.5" />
+              <path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5M14.5 19c0-2 1.4-3.7 3.5-4" />
+            </svg>
+            <div>
+              <strong>Encrypted Friends</strong>
+              <span>Mutual accept · Nostr &amp; nearby</span>
+            </div>
+          </a>
+          <a class="pillar-pill" href="#privacy-arch">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" />
+              <path d="m9.5 12 1.8 1.8 3.5-3.8" />
+            </svg>
+            <div>
+              <strong>On-Device Privacy</strong>
+              <span>Camera video stays on iPhone</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- PILLAR 1: HANDS-FREE CAMERA FLOW + 66-EXERCISE DIRECTORY -->
+      <section class="section" id="exercises" aria-labelledby="exercises-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="rule"></span>Pillar 01 · Hands-Free Camera Tracking</p>
+              <h2 id="exercises-heading">BUILT FOR REAL SETS.<br /><em>66 CAMERA EXERCISES.</em></h2>
+            </div>
+            <p class="section-lead">
+              Keep your hands on the bar, bells, or floor. On-device pose tracking follows your movement through
+              the whole gym workflow—with instant tap controls whenever you want them.
+            </p>
+          </div>
+
+          <ol class="flow-grid" aria-label="Four-step gym workflow">
+            <li class="flow-card">
+              <span class="step-num">01</span>
+              <h3>Prop &amp; Auto-Frame</h3>
+              <p>Live placement guidance tells you when your full movement range is in view before you touch a weight.</p>
+            </li>
+            <li class="flow-card">
+              <span class="step-num">02</span>
+              <h3>Hands-Free Start</h3>
+              <p>Raise a hand from your setup position or use the built-in countdown—no walking back to tap Start.</p>
+            </li>
+            <li class="flow-card">
+              <span class="step-num">03</span>
+              <h3>Voice Reps &amp; Cardio Time</h3>
+              <p>Hear spoken rep counts or active cardio and hold timing while large on-screen digits stay readable across the room.</p>
+            </li>
+            <li class="flow-card">
+              <span class="step-num">04</span>
+              <h3>Instant −1/+1 &amp; Rest Timer</h3>
+              <p>Adjust any rep in one tap, switch to manual tap logging anytime, and roll straight into your Lock Screen Live Activity rest timer.</p>
+            </li>
+          </ol>
+
+          <div class="directory-box" aria-labelledby="directory-title">
+            <div class="directory-top">
+              <div>
+                <h3 id="directory-title">Complete 66-Exercise Camera Directory</h3>
+                <p>Every built-in strength, bodyweight, machine, cable, core, and cardio movement with beta camera tracking.</p>
+              </div>
+              <span class="beta-badge">All 66 Built-In · Camera Beta</span>
+            </div>
+
+            <div class="ex-filter">
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-all" checked />
+              <label for="ex-all">All <span>66</span></label>
+
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-lower" />
+              <label for="ex-lower">Lower Body <span>20</span></label>
+
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-chest" />
+              <label for="ex-chest">Chest &amp; Push <span>12</span></label>
+
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-back" />
+              <label for="ex-back">Back &amp; Pull <span>10</span></label>
+
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-upper" />
+              <label for="ex-upper">Shoulders &amp; Arms <span>12</span></label>
+
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-core" />
+              <label for="ex-core">Core <span>5</span></label>
+
+              <input class="sr-only ex-radio" type="radio" name="ex-cat" id="ex-cardio" />
+              <label for="ex-cardio">Cardio &amp; Holds <span>7</span></label>
+
+              <ul class="ex-grid" aria-label="66 built-in camera-tracked exercises">
+                <!-- Lower Body (20) -->
+                <li class="ex-item cat-lower"><span>Back Squat</span><small>Barbell</small></li>
+                <li class="ex-item cat-lower"><span>Front Squat</span><small>Barbell</small></li>
+                <li class="ex-item cat-lower"><span>Bodyweight Squat</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-lower"><span>Goblet Squat</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-lower"><span>Hack Squat</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Smith Machine Squat</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Leg Press</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Romanian Deadlift</span><small>Barbell</small></li>
+                <li class="ex-item cat-lower"><span>Dumbbell RDL</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-lower"><span>Sumo Deadlift</span><small>Barbell</small></li>
+                <li class="ex-item cat-lower"><span>Good Morning</span><small>Barbell</small></li>
+                <li class="ex-item cat-lower"><span>Lunge</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-lower"><span>Reverse Lunge</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-lower"><span>Dumbbell Lunge</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-lower"><span>Leg Extension</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Leg Curl</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Standing Calf Raise</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Seated Calf Raise</span><small>Machine</small></li>
+                <li class="ex-item cat-lower"><span>Hip Thrust</span><small>Barbell</small></li>
+                <li class="ex-item cat-lower"><span>Glute Bridge</span><small>Bodyweight</small></li>
+
+                <!-- Chest & Push (12) -->
+                <li class="ex-item cat-chest"><span>Bench Press</span><small>Barbell</small></li>
+                <li class="ex-item cat-chest"><span>Incline Bench Press</span><small>Barbell</small></li>
+                <li class="ex-item cat-chest"><span>Decline Bench Press</span><small>Barbell</small></li>
+                <li class="ex-item cat-chest"><span>Dumbbell Bench Press</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-chest"><span>Incline Dumbbell Press</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-chest"><span>Dumbbell Chest Fly</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-chest"><span>Chest Press</span><small>Machine</small></li>
+                <li class="ex-item cat-chest"><span>Pec Deck Fly</span><small>Machine</small></li>
+                <li class="ex-item cat-chest"><span>Cable Crossover</span><small>Cable</small></li>
+                <li class="ex-item cat-chest"><span>Push-Up</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-chest"><span>Knee Push-Up</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-chest"><span>Dip</span><small>Bodyweight</small></li>
+
+                <!-- Back & Pull (10) -->
+                <li class="ex-item cat-back"><span>Deadlift</span><small>Barbell</small></li>
+                <li class="ex-item cat-back"><span>Barbell Row</span><small>Barbell</small></li>
+                <li class="ex-item cat-back"><span>Pendlay Row</span><small>Barbell</small></li>
+                <li class="ex-item cat-back"><span>Dumbbell Row</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-back"><span>Dumbbell Shrug</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-back"><span>Lat Pulldown</span><small>Cable</small></li>
+                <li class="ex-item cat-back"><span>Seated Cable Row</span><small>Cable</small></li>
+                <li class="ex-item cat-back"><span>Pull-Up</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-back"><span>Chin-Up</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-back"><span>Assisted Pull-Up</span><small>Machine</small></li>
+
+                <!-- Shoulders & Arms (12) -->
+                <li class="ex-item cat-upper"><span>Overhead Press</span><small>Barbell</small></li>
+                <li class="ex-item cat-upper"><span>Push Press</span><small>Barbell</small></li>
+                <li class="ex-item cat-upper"><span>Dumbbell Shoulder Press</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Lateral Raise</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Front Raise</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Rear Delt Fly</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Face Pull</span><small>Cable</small></li>
+                <li class="ex-item cat-upper"><span>Barbell Curl</span><small>Barbell</small></li>
+                <li class="ex-item cat-upper"><span>Dumbbell Curl</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Hammer Curl</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Dumbbell Tricep Extension</span><small>Dumbbell</small></li>
+                <li class="ex-item cat-upper"><span>Tricep Pushdown</span><small>Cable</small></li>
+
+                <!-- Core (5) -->
+                <li class="ex-item cat-core"><span>Plank</span><small>Timed Hold</small></li>
+                <li class="ex-item cat-core"><span>Ab Crunch Machine</span><small>Machine</small></li>
+                <li class="ex-item cat-core"><span>Sit-Up</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-core"><span>Hanging Leg Raise</span><small>Bodyweight</small></li>
+                <li class="ex-item cat-core"><span>Mountain Climber</span><small>Bodyweight</small></li>
+
+                <!-- Cardio & Conditioning (7) -->
+                <li class="ex-item cat-cardio"><span>Treadmill</span><small>Cardio</small></li>
+                <li class="ex-item cat-cardio"><span>Stationary Bike</span><small>Cardio</small></li>
+                <li class="ex-item cat-cardio"><span>Rowing Machine</span><small>Cardio</small></li>
+                <li class="ex-item cat-cardio"><span>Elliptical</span><small>Cardio</small></li>
+                <li class="ex-item cat-cardio"><span>Stair Climber</span><small>Cardio</small></li>
+                <li class="ex-item cat-cardio"><span>Jump Rope</span><small>Cardio</small></li>
+                <li class="ex-item cat-cardio"><span>Jumping Jack</span><small>Bodyweight</small></li>
+              </ul>
+            </div>
+
+            <p class="directory-note">
+              Camera tracking is marked <strong>beta</strong> across all 66 exercises—counts depend on framing,
+              lighting, and visibility. Add unlimited custom exercises or log any set by tap whenever you prefer.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILLAR 2: REAL APP SCREENS SHOWCASE (VISIBLE!) -->
+      <section class="section alt" id="screens" aria-labelledby="screens-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="rule"></span>Pillar 02 · Real iPhone Experience</p>
+              <h2 id="screens-heading">A COMPLETE LOG.<br /><em>ZERO CLUTTER.</em></h2>
+            </div>
+            <p class="section-lead">
+              Built in native SwiftUI for fast gym-floor use—with dark contrast, clear targets, instant set edits,
+              and local data portability from day one.
+            </p>
+          </div>
+
+          <div class="screens-grid">
+            <figure class="phone-card">
+              <div class="phone-bezel">
+                <img
+                  loading="lazy"
+                  src="/media/plan.webp"
+                  width="540"
+                  height="1174"
+                  alt="Plan screen showing Starter Full Body routine, 5 exercises, camera-counted badge, weekly schedule, and Start button"
+                />
+              </div>
+              <figcaption>
+                <strong>Plan &amp; Programs</strong>
+                <span>Routines, multi-day programs, supersets, target reps &amp; loads, and camera-ready tags.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="phone-card">
+              <div class="phone-bezel">
+                <img
+                  loading="lazy"
+                  src="/media/set.webp"
+                  width="540"
+                  height="1174"
+                  alt="Workout complete review screen with camera-counted sets, instant minus and plus buttons, and one-tap Save"
+                />
+              </div>
+              <figcaption>
+                <strong>Today &amp; Set Review</strong>
+                <span>Camera-counted sets clearly badged, 1-tap −1/+1 adjustments, and instant save to Apple Health.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="phone-card">
+              <div class="phone-bezel">
+                <img
+                  loading="lazy"
+                  src="/media/stats.webp"
+                  width="540"
+                  height="1174"
+                  alt="Stats screen showing weekly target ring, reps, sets, minutes, all-time workouts, and 8-week volume trend chart"
+                />
+              </div>
+              <figcaption>
+                <strong>Stats, PRs &amp; History</strong>
+                <span>Weekly consistency rings, standing PRs, 8-week volume trends, CSV import &amp; JSON backup.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="phone-card">
+              <div class="phone-bezel">
+                <img
+                  loading="lazy"
+                  src="/media/coach.webp"
+                  width="540"
+                  height="1174"
+                  alt="AI Coach screen showing AI Chat, Share Packet, MCP Server, and Snapshots preview tabs with on-device privacy disclosure"
+                />
+              </div>
+              <figcaption>
+                <strong>AI Coach Preview</strong>
+                <span>Explore AI Chat, Share Packet, MCP Server, and opt-in snapshots free before upgrading.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <ul class="capability-chips" aria-label="Included training log capabilities">
+            <li>Supersets &amp; Target Loads</li>
+            <li>Strong &amp; Hevy CSV Import</li>
+            <li>CSV Export &amp; JSON Backup</li>
+            <li>Apple Health Workout Write</li>
+            <li>Lock Screen Live Activity Rest Timer</li>
+            <li>Works Offline Without an Account</li>
+          </ul>
+          <p class="screens-footnote">Real iPhone screenshots showing seeded demonstration training data.</p>
+        </div>
+      </section>
+
+      <!-- PILLAR 3: INTERACTIVE ZERO-JS APP PREVIEW -->
+      <section class="section" id="preview" aria-labelledby="preview-heading">
+        <div class="wrap preview-grid">
+          <div class="section-copy">
+            <p class="eyebrow"><span class="rule"></span>Pillar 03 · Interactive Zero-JS Preview</p>
+            <h2 id="preview-heading">TAKE A SET<br /><em>FOR A SPIN.</em></h2>
+            <p>
+              Run a 12-second illustrated squat set right in your browser—no JavaScript, no downloads, and your
+              camera stays completely off. Watch each rep count as the athlete stands, inspect rep-by-rep tempo
+              and depth, then explore all three AI Coach modes.
+            </p>
+            <ul class="preview-highlights">
+              <li><strong>Tempo &amp; ROM Fatigue</strong> — Compare Rep 1 vs Final Rep eccentric control and depth.</li>
+              <li><strong>Multi-Week Progression</strong> — Inspect sample 4-week e1RM trend and concrete next-session targets.</li>
+              <li><strong>Peak-Phase Snapshots</strong> — Preview face-blurred Setup, Bottom Turnaround, and Final Rep cards.</li>
+            </ul>
+            <p class="sample-note">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="6" width="16" height="12" rx="2" />
+                <path d="m5 4 14 16" />
+              </svg>
+              Simulated workout preview. Your camera never activates on this site.
+            </p>
+            <div class="preview-links">
+              <a class="button primary" href="/preview.html">Open Full-Screen Preview</a>
+              <a class="text-link" href="/preview.html#coach">Jump straight to AI Coach</a>
+            </div>
+          </div>
+
+          <div class="demo-window">
+            <iframe
+              title="Interactive sample workout and upgraded AI Coach preview"
+              src="/preview.html"
+              referrerpolicy="no-referrer"
+              allow="camera 'none'; microphone 'none'; geolocation 'none'"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILLAR 4: YOUR DATA, YOUR AI — BYOK + MCP ECOSYSTEM -->
+      <section class="section alt" id="ai-coach" aria-labelledby="coach-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="rule"></span>Pillar 04 · Open BYOK + MCP AI Coach</p>
+              <h2 id="coach-heading">YOUR DATA. YOUR AI.<br /><em>ZERO LOCK-IN.</em></h2>
+            </div>
+            <p class="section-lead">
+              Most fitness apps bury your log behind a generic chatbot with a monthly token markup. Workout For Me
+              lets you plug in your own frontier model—or connect your desktop AI directly over local Wi-Fi.
+            </p>
+          </div>
+
+          <div class="coach-modes">
+            <article class="mode-card">
+              <span class="mode-kicker">Mode 01 · In-App Chat</span>
+              <h3>Bring Your Own API Key</h3>
+              <p>
+                Connect <strong>OpenAI (ChatGPT)</strong>, <strong>Anthropic (Claude)</strong>, or
+                <strong>Google Gemini</strong> directly from iOS Keychain. Zero middleman markup, with explicit
+                per-provider consent before anything is sent.
+              </p>
+            </article>
+
+            <article class="mode-card featured">
+              <span class="mode-kicker">Mode 02 · Open Protocol</span>
+              <h3>Local Wi-Fi MCP Server</h3>
+              <p>
+                Toggle on a device-only <strong>MCP 2025-03-26</strong> server secured with a Bearer token to link
+                Claude Desktop, ChatGPT, or any MCP client on your Wi-Fi straight to your structured training log.
+              </p>
+            </article>
+
+            <article class="mode-card">
+              <span class="mode-kicker">Mode 03 · Portable Context</span>
+              <h3>Reviewed Share Packet</h3>
+              <p>
+                Review and export a structured training summary—session history, progression trends, and numeric
+                pose telemetry—to paste or share into any AI app you already use.
+              </p>
+            </article>
+          </div>
+
+          <div class="coach-workbench">
+            <figure class="workbench-panel">
+              <figcaption>
+                <span class="wb-dot" aria-hidden="true"></span>
+                <strong>Sample Coaching Context</strong>
+                <span class="wb-badge">Simulated Set</span>
+              </figcaption>
+              <div class="wb-body">
+                <p class="wb-prompt">“Compare my rep tempo, 4-week progression, and peak-phase form.”</p>
+
+                <div class="wb-subhead">
+                  <span>Rep Tempo &amp; Relative Depth</span>
+                  <span>Down / Up</span>
+                </div>
+                <div
+                  class="tempo-chart"
+                  role="img"
+                  aria-label="Sample squat set timings: Rep 1 two seconds down, one second up, full depth; Rep 2 two seconds down, one second up, matched depth; Rep 3 three seconds down, one second up, slightly shallower."
+                >
+                  <div class="chart-row">
+                    <span>Rep 1</span>
+                    <div class="chart-bar"><i class="w-66"></i></div>
+                    <b>2.0 s · Full</b>
+                  </div>
+                  <div class="chart-row">
+                    <span>Rep 2</span>
+                    <div class="chart-bar"><i class="w-66"></i></div>
+                    <b>2.0 s · Matched</b>
+                  </div>
+                  <div class="chart-row">
+                    <span>Rep 3</span>
+                    <div class="chart-bar"><i class="w-100"></i></div>
+                    <b class="hi">3.0 s · High</b>
+                  </div>
+                </div>
+
+                <div class="wb-metrics">
+                  <div>
+                    <small>4-Week e1RM Trend</small>
+                    <strong>196 → 214 lb</strong>
+                    <span>Top of 3 × 8–10 target reached</span>
+                  </div>
+                  <div>
+                    <small>Next-Session Target</small>
+                    <strong>180 lb × 8</strong>
+                    <span>+15 s rest to hold Rep 3 depth</span>
+                  </div>
+                </div>
+
+                <div class="wb-subhead">
+                  <span>Opt-In Peak-Phase Snapshots</span>
+                  <span>Off by Default · Face Blur ON</span>
+                </div>
+                <div class="wb-snapshots" role="img" aria-label="Three illustrated face-blurred form keyframes: Setup, Bottom Turnaround, and Final Rep Fatigue Check">
+                  <div class="snap-tile">
+                    <svg viewBox="0 0 88 82" aria-hidden="true">
+                      <rect width="88" height="82" rx="6" fill="#0d1418" />
+                      <line x1="12" y1="70" x2="76" y2="70" stroke="#263840" stroke-width="2" />
+                      <circle cx="44" cy="17" r="8" fill="#58dbb0" opacity="0.24" />
+                      <circle cx="44" cy="17" r="4.8" fill="#a2b7be" opacity="0.6" />
+                      <path d="M44 26 L44 46 M44 32 L61 34 M44 46 L40 59 L40 69 M44 46 L49 59 L49 69" stroke="#58dbb0" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                    <span>Setup</span>
+                  </div>
+                  <div class="snap-tile">
+                    <svg viewBox="0 0 88 82" aria-hidden="true">
+                      <rect width="88" height="82" rx="6" fill="#0d1418" />
+                      <line x1="12" y1="70" x2="76" y2="70" stroke="#263840" stroke-width="2" />
+                      <circle cx="38" cy="30" r="8" fill="#58dbb0" opacity="0.24" />
+                      <circle cx="38" cy="30" r="4.8" fill="#a2b7be" opacity="0.6" />
+                      <path d="M38 39 L29 54 M36 44 L56 42 M29 54 L50 54 L47 69 M29 54 L46 58 L43 69" stroke="#80f0ca" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                    <span>Bottom Turnaround</span>
+                  </div>
+                  <div class="snap-tile">
+                    <svg viewBox="0 0 88 82" aria-hidden="true">
+                      <rect width="88" height="82" rx="6" fill="#0d1418" />
+                      <line x1="12" y1="70" x2="76" y2="70" stroke="#263840" stroke-width="2" />
+                      <circle cx="41" cy="25" r="8" fill="#58dbb0" opacity="0.24" />
+                      <circle cx="41" cy="25" r="4.8" fill="#a2b7be" opacity="0.6" />
+                      <path d="M41 34 L32 49 M39 39 L59 38 M32 49 L51 52 L47 69 M32 49 L47 56 L43 69" stroke="#b8f794" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                    <span>Final Rep Check</span>
+                  </div>
+                </div>
+              </div>
+            </figure>
+
+            <div class="workbench-panel mcp-panel">
+              <div class="mcp-header">
+                <span class="wb-dot" aria-hidden="true"></span>
+                <strong>Structured MCP Tools</strong>
+                <span class="wb-badge mono">MCP 2025-03-26</span>
+              </div>
+              <div class="wb-body">
+                <p class="mcp-intro">
+                  Every tool enforces per-provider consent on your iPhone. Stop the local server or reset AI Coach
+                  privacy in one confirmation anytime.
+                </p>
+                <ul class="mcp-tool-list">
+                  <li>
+                    <code>get_training_overview</code>
+                    <span>Multi-week adherence, streaks, volume trends, muscle balance, and stalled-lift alerts.</span>
+                  </li>
+                  <li>
+                    <code>get_active_workout</code>
+                    <span>Live in-progress session context, intra-session fatigue trend, and prior-session baseline.</span>
+                  </li>
+                  <li>
+                    <code>list_workouts</code> &amp; <code>get_workout_detail</code>
+                    <span>Paginated workout history plus per-exercise targets, every logged set, and snapshot links.</span>
+                  </li>
+                  <li>
+                    <code>get_exercise_progression</code> &amp; <code>get_personal_records</code>
+                    <span>Load, rep, tempo, ROM, consistency, plateau status, camera-angle drift, and standing PRs.</span>
+                  </li>
+                  <li>
+                    <code>get_set_pose_telemetry</code>
+                    <span>Per-rep eccentric/concentric tempo, relative depth, consistency, symmetry, and rejection breakdown.</span>
+                  </li>
+                  <li>
+                    <code>get_training_plan</code>
+                    <span>Active program, weekly schedule, routines, target loads, set kinds, and rest timers.</span>
+                  </li>
+                  <li>
+                    <code>get_form_keyframes</code>
+                    <span>Opt-in face-blurred peak-phase keyframes (up to 5 compact JPEGs/set)—only when separately authorized.</span>
+                  </li>
+                </ul>
+                <div class="mcp-cta">
+                  <a class="button primary" href="/preview.html#coach">Explore AI Coach Preview</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="coach-disclosure">
+            Browse interactive AI Coach examples free. Live BYOK Chat, Share Packet, Local Wi-Fi MCP Server, and
+            opt-in form snapshots unlock with Pro. Using your own API key may incur separate AI provider charges.
+            Form snapshots are off by default, face blur is on by default, and snapshots leave your device only
+            when you explicitly send them to your chosen AI coach.
+          </p>
+        </div>
+      </section>
+
+      <!-- PILLAR 5: PRIVATE, DECENTRALIZED FRIENDS -->
+      <section class="section" id="friends" aria-labelledby="friends-heading">
+        <div class="wrap friends-grid">
+          <div class="friends-copy">
+            <p class="eyebrow"><span class="rule"></span>Pillar 05 · Private Decentralized Friends</p>
+            <h2 id="friends-heading">TRAIN WITH FRIENDS.<br /><em>NOT AN ALGORITHM.</em></h2>
+            <p class="friends-lead">
+              Share finished workouts strictly with people you actually know—without building a public follower
+              graph, handing your social circle to an ad network, or broadcasting your gym schedule to strangers.
+            </p>
+            <ul class="friends-points">
+              <li>
+                <strong>Mutual-Acceptance Pairing</strong>
+                <span>Connect in person via QR scan, single-use invite link, or nearby gym pairing (MultipeerConnectivity).</span>
+              </li>
+              <li>
+                <strong>End-to-End Encrypted Circles</strong>
+                <span>On-device <code>secp256k1</code> keys in iOS Keychain, <code>NIP-44</code> / <code>NIP-59</code> Gift-Wrap over your chosen Nostr relays, and <code>O(1)</code> symmetric circle keys that rotate immediately on remove or block.</span>
+              </li>
+              <li>
+                <strong>Built-In Safety &amp; Control</strong>
+                <span>Local content screening, instant Hide, Remove, Block, and reviewed Report controls, passphrase-encrypted identity backup, and 1-tap Account Deletion.</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="circle-mockup" aria-label="Illustrated private encrypted Friends circle">
+            <div class="circle-head">
+              <div>
+                <small>Private Circle · Mutual Accept Only</small>
+                <strong>Saturday Barbell Crew</strong>
+              </div>
+              <span class="e2ee-pill">E2EE · NIP-44 / NIP-59</span>
+            </div>
+            <div class="circle-members">
+              <div class="member-chip"><span class="avatar a1">MK</span> Maya · Paired via QR</div>
+              <div class="member-chip"><span class="avatar a2">DR</span> Devon · Nearby Gym</div>
+              <div class="member-chip"><span class="avatar a3">SP</span> Sam · Invite Link</div>
+            </div>
+            <div class="circle-post">
+              <div class="post-top">
+                <strong>Maya finished Lower Strength</strong>
+                <span>Encrypted · 30-day relay expiry</span>
+              </div>
+              <p class="post-summary">Back Squat 3 × 8 · Romanian Deadlift 3 × 10 · Reverse Lunge 3 × 12</p>
+              <div class="post-controls" aria-hidden="true">
+                <span>Hide</span>
+                <span>Remove</span>
+                <span>Block &amp; Rotate Key</span>
+                <span>Report</span>
+              </div>
+            </div>
+            <div class="circle-foot">
+              <span>No public feed · No follower counts · No ad tracking</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PRIVACY ARCHITECTURE MATRIX -->
+      <section class="section alt" id="privacy-arch" aria-labelledby="privacy-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="rule"></span>Privacy Architecture</p>
+              <h2 id="privacy-heading">CAMERA VIDEO STAYS<br /><em>ON YOUR DEVICE.</em></h2>
+            </div>
+            <p class="section-lead">
+              A clear line between what never leaves your iPhone and what travels only when you explicitly trigger it.
+            </p>
+          </div>
+
+          <div class="privacy-grid">
+            <article class="privacy-card local">
+              <div class="privacy-card-head">
+                <span class="shield-badge">Always On Your iPhone</span>
+                <h3>Local by Architecture</h3>
+              </div>
+              <ul>
+                <li><strong>Live camera &amp; pose tracking:</strong> Frames are processed locally on-device. Raw camera video is never recorded and never written to your Photos library.</li>
+                <li><strong>Your training database:</strong> Workouts, plans, PRs, custom exercises, and settings live locally—no account required.</li>
+                <li><strong>Keys in iOS Keychain:</strong> Your optional AI provider API keys and private Friends cryptographic keys stay protected on-device.</li>
+                <li><strong>Opt-in form snapshots:</strong> Off by default, face blur on by default, protected with iOS Complete File Protection, excluded from iCloud Backup and JSON backups, with 7/30/90-day auto-pruning.</li>
+                <li><strong>Zero intrusive permissions:</strong> No Photos, Contacts, Location, Microphone, Calendar, Bluetooth tracking, IDFA, or App Tracking Transparency.</li>
+              </ul>
+            </article>
+
+            <article class="privacy-card optin">
+              <div class="privacy-card-head">
+                <span class="optin-badge">Explicit User Action Only</span>
+                <h3>Under Your Control</h3>
+              </div>
+              <ul>
+                <li><strong>AI Coach (Pro, opt-in):</strong> Sends only the context scope you approve to OpenAI, Anthropic, Google Gemini, Share Packet, or your active Local Wi-Fi MCP client. Form snapshots leave only when you explicitly send them.</li>
+                <li><strong>Private Friends (opt-in):</strong> Sends end-to-end encrypted workout posts to your mutually accepted circle via your chosen Nostr relays or nearby Wi-Fi.</li>
+                <li><strong>Exports &amp; Apple Health (opt-in):</strong> CSV/JSON backups go only where you choose in the iOS share sheet; Apple Health writes completed workouts only if enabled.</li>
+                <li><strong>Free-tier contextual ads:</strong> Non-personalized AdMob ads (<code>npa = 1</code>, UMP where required) during rest and after workouts—never during active lifting, and removed on Pro.</li>
+              </ul>
+              <p class="privacy-card-link">
+                Read every detail and deletion control in the <a href="/privacy.html">Privacy Policy</a> and
+                <a href="/support.html">Support Guide</a>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HONEST FREE VS PRO PRICING -->
+      <section class="section" id="plans" aria-labelledby="plans-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><span class="rule"></span>Transparent Pricing</p>
+              <h2 id="plans-heading">START FREE.<br /><em>UPGRADE IF YOU WANT MORE.</em></h2>
+            </div>
+            <p class="section-lead">
+              All 66 beta camera exercises, structured plans, PR stats, CSV/JSON portability, and Private Friends are
+              included free—no account wall. Pro removes ads and unlocks custom rest timers plus live AI Coach tools.
+            </p>
+          </div>
+
+          <div class="plan-grid">
+            <article class="plan">
+              <div class="plan-top">
+                <span class="plan-tag">Core Training</span>
+                <h3>Free</h3>
+                <p class="price">$0</p>
+                <p class="lifetime">No account required</p>
+              </div>
+              <ul>
+                <li>All <strong>66 camera-tracked exercises</strong> (beta) + 1-tap manual logging &amp; custom lifts</li>
+                <li>Full <strong>Plan</strong>, programs, supersets, target loads &amp; weekly schedules</li>
+                <li><strong>Stats</strong>, standing PRs, 8-week volume trends, Strong/Hevy CSV import &amp; JSON backup</li>
+                <li><strong>Private Decentralized Friends</strong> (QR, invite link &amp; nearby gym pairing)</li>
+                <li>Interactive <strong>AI Coach examples</strong> to preview before upgrading</li>
+                <li>Default rest timer &amp; optional Apple Health workout write</li>
+              </ul>
+              <p class="fine">
+                Contextual, non-personalized ads may appear during rest and after completed workouts—never during
+                active lifting.
+              </p>
+            </article>
+
+            <article class="plan pro">
+              <div class="plan-top">
+                <span class="plan-tag pro-tag">Ad-Free + Live AI Coach</span>
+                <h3>Pro</h3>
+                <p class="price">$4.99 <small>/ month</small></p>
+                <p class="lifetime">or <strong>$119.99</strong> one-time Lifetime</p>
+              </div>
+              <ul>
+                <li>Everything in Free, completely <strong>ad-free</strong></li>
+                <li><strong>Custom rest timers</strong> from 15 s to 10 min</li>
+                <li><strong>Live AI Coach BYOK Chat</strong> (OpenAI, Anthropic Claude, Google Gemini)</li>
+                <li><strong>Local Wi-Fi MCP Server</strong> (<code>2025-03-26</code>) for desktop &amp; MCP AI assistants</li>
+                <li><strong>Reviewed Share Packet</strong> export for any AI app</li>
+                <li><strong>Opt-in face-blurred peak-phase form snapshots</strong> (up to 5 compact JPEGs/set, off by default)</li>
+              </ul>
+              <p class="fine">
+                Planned US prices via native Apple StoreKit 2. Monthly renews automatically until canceled in Apple
+                Account settings; Lifetime is a one-time non-consumable purchase. Separate AI provider charges may
+                apply when using your own API key.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAUNCH & CONTACT BAND -->
+      <section class="launch-band" id="launch" aria-labelledby="launch-heading">
+        <div class="wrap launch-inner">
+          <div class="launch-copy">
+            <p class="eyebrow"><span class="rule"></span>iPhone Release</p>
+            <h2 id="launch-heading">COMING TO IPHONE.</h2>
+            <p>
+              Releasing on iPhone in <strong>140+ countries worldwide</strong> (including the US, Canada, UK,
+              Australia, New Zealand, Japan, and Singapore). Built for adults <strong>18 and older</strong>. Camera
+              video stays on your device.
+            </p>
+          </div>
+          <div class="launch-actions">
+            <a
+              class="button primary"
+              href="mailto:workout-for-me-support@googlegroups.com?subject=Workout%20For%20Me%20launch%20inquiry"
+              >Ask About the Launch</a
+            >
+            <a class="button outline" href="/preview.html">Try Interactive Preview</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-band">
+      <div class="wrap footer">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <img src="/workout-for-me.png?v=2" alt="" width="30" height="30" />
+            <span>Workout For Me</span>
+          </a>
+          <p class="footer-meta">
+            Run by <strong>Bhuvan Yeturu</strong> ·
+            <a href="mailto:workout-for-me-support@googlegroups.com">workout-for-me-support@googlegroups.com</a>
+          </p>
+        </div>
+        <nav aria-label="Legal and support">
+          <a href="/preview.html">Interactive Preview</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/support.html">Support</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

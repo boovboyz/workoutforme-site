@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Interactive iPhone Preview · Workout For Me</title>
+    <link rel="icon" href="/workout-for-me.png?v=2" />
+    <link rel="stylesheet" href="/preview.css" />
+  </head>
+  <body>
+    <main class="device entry">
+      <section id="recap" class="screen sheet" tabindex="-1" aria-label="Workout complete">
+        <header class="sheet-nav">
+          <a href="#ready">Close</a>
+          <h1>Workout complete</h1>
+        </header>
+        <div class="sheet-content">
+          <div class="group routine">
+            <span class="routine-icon"
+              ><svg
+                class="icon icon-check"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m4 12 5 5L20 6" /></svg
+            ></span>
+            <div>
+              <h2>Sample squat set</h2>
+              <p>12 seconds · 1 set · 3 reps</p>
+            </div>
+          </div>
+
+          <h2 class="section-heading">Logged set</h2>
+          <div class="group set-entry">
+            <div>
+              <h3>Bodyweight Squat</h3>
+              <span class="set-meta"
+                ><svg
+                  class="icon icon-camera"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="6" width="18" height="13" rx="3" />
+                  <path d="m7 6 1.5-2h7L17 6" />
+                  <circle cx="12" cy="12.5" r="3" />
+                </svg>
+                Set 1 · Camera (beta)</span
+              >
+            </div>
+            <div class="rep-adjust" aria-label="3 reps counted, adjustable with minus or plus">
+              <span class="adj-pill" aria-hidden="true">−</span>
+              <strong>3 reps</strong>
+              <span class="adj-pill" aria-hidden="true">+</span>
+            </div>
+          </div>
+
+          <h2 class="section-heading">Per-rep tempo &amp; depth</h2>
+          <div class="group tempo">
+            <table>
+              <caption class="sr-only">
+                Simulated rep-by-rep tempo and relative depth for the three illustrated squats
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Rep</th>
+                  <th scope="col">Down</th>
+                  <th scope="col">Up</th>
+                  <th scope="col">Depth</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>2.0 s</td>
+                  <td>1.0 s</td>
+                  <td class="depth-ok">Full</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>2.0 s</td>
+                  <td>1.0 s</td>
+                  <td class="depth-ok">Matched</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td class="last-lower">3.0 s</td>
+                  <td>1.0 s</td>
+                  <td class="depth-drift">Slightly high</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="footnote">
+            Simulated camera timings with a one-second pause between reps. In the app, tap − or + to adjust any count before saving.
+          </p>
+        </div>
+        <div class="sheet-actions">
+          <a class="primary" href="#coach"
+            ><svg
+              class="icon icon-spark"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="m10.5 3 1.8 5.7 5.7 1.8-5.7 1.8-1.8 5.7-1.8-5.7L3 10.5l5.7-1.8ZM18.5 14l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9Z"
+              />
+            </svg>
+            Review with AI Coach</a
+          ><a class="secondary" href="#ready"
+            ><svg
+              class="icon icon-repeat"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 9a8 8 0 1 1-.6 5M5 4v5h5" />
+            </svg>
+            Replay sample set</a
+          >
+        </div>
+      </section>
+
+      <section id="coach" class="screen sheet" tabindex="-1" aria-label="AI Coach preview">
+        <header class="sheet-nav">
+          <a href="#recap">Recap</a>
+          <h1>AI Coach</h1>
+        </header>
+        <div class="sheet-content coach-content">
+          <div class="coach-badges">
+            <span class="chat-mode">
+              <svg
+                class="icon icon-spark"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="m10.5 3 1.8 5.7 5.7 1.8-5.7 1.8-1.8 5.7-1.8-5.7L3 10.5l5.7-1.8Z"
+                />
+              </svg>
+              Sample Pro Preview
+            </span>
+            <span class="mcp-tag">BYOK · MCP 2025-03-26</span>
+          </div>
+          <h2>Structured coaching on your real sets</h2>
+          <p class="intro">Bodyweight Squat · Set 1 · 4-week sample history</p>
+
+          <fieldset class="questions">
+            <legend>Inspect coaching capability</legend>
+            <div class="question-tabs">
+              <input
+                class="sr-only question-radio"
+                type="radio"
+                name="question"
+                id="q-fatigue"
+                checked
+              /><label for="q-fatigue">Tempo &amp; ROM</label
+              ><input
+                class="sr-only question-radio"
+                type="radio"
+                name="question"
+                id="q-progress"
+              /><label for="q-progress">Progression</label
+              ><input
+                class="sr-only question-radio"
+                type="radio"
+                name="question"
+                id="q-snapshots"
+              /><label for="q-snapshots">Snapshots</label>
+            </div>
+
+            <div class="conversation group">
+              <article class="reply reply-fatigue">
+                <div class="conversation-title">
+                  <span>get_set_pose_telemetry</span>
+                  <span class="sample-pill">Sample</span>
+                </div>
+                <h3>Where did my form drift across this set?</h3>
+                <div class="mini-bars" role="img" aria-label="Rep 1: 2 seconds down, full depth. Rep 2: 2 seconds down, matched depth. Rep 3: 3 seconds down, slightly shallower turnaround.">
+                  <div class="bar-row">
+                    <span>Rep 1</span>
+                    <div class="bar-track"><i class="fill-2"></i></div>
+                    <b>2.0 s · Full</b>
+                  </div>
+                  <div class="bar-row">
+                    <span>Rep 2</span>
+                    <div class="bar-track"><i class="fill-2"></i></div>
+                    <b>2.0 s · Full</b>
+                  </div>
+                  <div class="bar-row">
+                    <span>Rep 3</span>
+                    <div class="bar-track"><i class="fill-3"></i></div>
+                    <b class="hi">3.0 s · High</b>
+                  </div>
+                </div>
+                <p>
+                  Lowering slowed by 1.0 s on the final rep and turnaround rose slightly above Reps 1–2 while concentric drive stayed steady at 1.0 s. Hold a steady 2-second lowering count and add 15 s rest before the next set.
+                </p>
+              </article>
+
+              <article class="reply reply-progress">
+                <div class="conversation-title">
+                  <span>get_exercise_progression</span>
+                  <span class="sample-pill">Sample</span>
+                </div>
+                <h3>Am I ready to increase load next week?</h3>
+                <div class="trend-grid">
+                  <div class="trend-box">
+                    <small>4-Wk e1RM Trend</small>
+                    <strong>+18 lb</strong>
+                    <span>196 → 214 lb est.</span>
+                  </div>
+                  <div class="trend-box">
+                    <small>Weekly Lower Sets</small>
+                    <strong>12 sets</strong>
+                    <span>Balanced quad/hinge</span>
+                  </div>
+                </div>
+                <p>
+                  You hit the top of your 8–10 rep target across all three working sets without turnaround slowdown. Consider moving to <strong>180 lb for 3 × 8</strong> next session and keeping rest at 2 min 30 s.
+                </p>
+              </article>
+
+              <article class="reply reply-snapshots">
+                <div class="conversation-title">
+                  <span>get_form_keyframes</span>
+                  <span class="sample-pill">Face blur ON</span>
+                </div>
+                <h3>Peak-phase form snapshot review</h3>
+                <div class="kf-grid" role="img" aria-label="Three illustrated peak-phase form snapshots with blurred faces: Setup, Bottom Turnaround, and Final Rep Check">
+                  <div class="kf-card">
+                    <svg viewBox="0 0 80 86" aria-hidden="true">
+                      <rect width="80" height="86" rx="6" fill="#131c20" />
+                      <line x1="12" y1="74" x2="68" y2="74" stroke="#283a42" stroke-width="2" />
+                      <circle cx="40" cy="18" r="8" fill="#58dbb0" opacity="0.28" />
+                      <circle cx="40" cy="18" r="5" fill="#9eb5bc" opacity="0.55" />
+                      <path d="M40 27 L40 48 M40 33 L56 35 M40 48 L36 62 L36 73 M40 48 L45 62 L45 73" stroke="#58dbb0" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                    <span>Setup</span>
+                  </div>
+                  <div class="kf-card">
+                    <svg viewBox="0 0 80 86" aria-hidden="true">
+                      <rect width="80" height="86" rx="6" fill="#131c20" />
+                      <line x1="12" y1="74" x2="68" y2="74" stroke="#283a42" stroke-width="2" />
+                      <circle cx="35" cy="32" r="8" fill="#58dbb0" opacity="0.28" />
+                      <circle cx="35" cy="32" r="5" fill="#9eb5bc" opacity="0.55" />
+                      <path d="M35 41 L27 57 M33 46 L52 44 M27 57 L46 57 L43 73 M27 57 L42 61 L39 73" stroke="#80f0ca" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                    <span>Bottom</span>
+                  </div>
+                  <div class="kf-card">
+                    <svg viewBox="0 0 80 86" aria-hidden="true">
+                      <rect width="80" height="86" rx="6" fill="#131c20" />
+                      <line x1="12" y1="74" x2="68" y2="74" stroke="#283a42" stroke-width="2" />
+                      <circle cx="38" cy="27" r="8" fill="#58dbb0" opacity="0.28" />
+                      <circle cx="38" cy="27" r="5" fill="#9eb5bc" opacity="0.55" />
+                      <path d="M38 36 L30 51 M36 41 L55 40 M30 51 L47 54 L43 73 M30 51 L43 58 L39 73" stroke="#b8f794" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                    <span>Final rep</span>
+                  </div>
+                </div>
+                <p>
+                  Opt-in snapshots save up to 5 compact keyframes per camera set—off by default, face blur on by default, excluded from iCloud Backup, and sent only when you tap send.
+                </p>
+              </article>
+            </div>
+          </fieldset>
+
+          <p class="footnote">
+            Sample data only. Live BYOK Chat (OpenAI, Claude, Gemini), Share Packet, MCP Server, and snapshots unlock with Pro; separate AI provider charges may apply.
+          </p>
+        </div>
+        <div class="sheet-actions">
+          <a class="primary" href="#ready"
+            ><svg
+              class="icon icon-repeat"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 9a8 8 0 1 1-.6 5M5 4v5h5" />
+            </svg>
+            Replay sample set</a
+          >
+          <div class="paired">
+            <a class="secondary" href="#recap">Set recap</a
+            ><a class="secondary" href="/#plans" target="_top">See Free &amp; Pro</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="ready" class="screen ready-screen" aria-label="Sample workout ready">
+        <div class="camera-feed poster">
+          <div
+            class="athlete"
+            role="img"
+            aria-label="Illustrated athlete standing on a mat, with camera pose marks at the shoulder, hip, knee and ankle"
+          ></div>
+          <header class="workout-header">
+            <a class="round-button" href="/#preview" target="_top" aria-label="Exit sample workout"
+              ><svg
+                class="icon icon-close"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 6 12 12M18 6 6 18" /></svg
+            ></a>
+            <div class="exercise-pill"><h1>Bodyweight Squat</h1></div>
+            <details class="set-menu">
+              <summary class="round-button" aria-label="Workout menu">
+                <svg
+                  class="icon icon-more"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="5" cy="12" r="1" />
+                  <circle cx="12" cy="12" r="1" />
+                  <circle cx="19" cy="12" r="1" />
+                </svg>
+              </summary>
+              <nav aria-label="Workout menu options">
+                <a href="/preview.html#recap">See set recap</a
+                ><a href="/preview.html#coach">Preview AI Coach</a
+                ><a href="/" target="_top">Back to website</a>
+              </nav>
+            </details>
+          </header>
+          <div class="set-target">3 reps <span>·</span> Set 1/1</div>
+          <div class="count-hud" aria-hidden="true">
+            <svg class="rep-ring" viewBox="0 0 100 100">
+              <circle class="ring-track" cx="50" cy="50" r="44" />
+              <circle class="ring-amount" pathLength="3" cx="50" cy="50" r="44" />
+            </svg>
+            <div class="count-inner">
+              <span class="digit-window"><b>0</b></span
+              ><small>REPS</small>
+            </div>
+          </div>
+          <div class="scene-bottom">
+            <span class="tracking-status"
+              ><svg
+                class="icon icon-eye"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6S2 12 2 12Z" />
+                <circle cx="12" cy="12" r="2.5" /></svg
+              >READY</span
+            ><span class="sample-marker">Simulated camera</span>
+          </div>
+        </div>
+        <div class="control-tray">
+          <div class="tray-title">
+            <svg
+              class="icon icon-camera"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="6" width="18" height="13" rx="3" />
+              <path d="m7 6 1.5-2h7L17 6" />
+              <circle cx="12" cy="12.5" r="3" />
+            </svg>
+            Camera tracking (beta)
+          </div>
+          <p>Watch three squats count hands-free, then inspect tempo, progression, and opt-in snapshots in AI Coach.</p>
+          <a class="primary" href="/preview-set.html"
+            ><svg
+              class="icon icon-play"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m8 5 11 7-11 7Z" />
+            </svg>
+            Start sample set</a
+          >
+          <a class="secondary" href="#coach">Jump to AI Coach preview</a>
+        </div>
+      </section>
+      <footer class="demo-footer">
+        <a href="/" target="_top">Workout For Me</a><span>Zero-JS interactive preview</span>
+      </footer>
+    </main>
+  </body>
+</html>

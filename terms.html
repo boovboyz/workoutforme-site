@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090d0f">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; connect-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Terms of Use — Workout For Me</title>
+  <link rel="canonical" href="https://workoutforme.app/terms.html">
+  <link rel="icon" type="image/png" href="/workout-for-me.png?v=2">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090d0f;
+      --surface: #11171b;
+      --surface-2: #161f24;
+      --line: #233138;
+      --ink: #eef3f4;
+      --muted: #a6b7bc;
+      --mint: #58dbb0;
+      --mint-soft: rgba(88, 219, 176, 0.12);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(88, 219, 176, 0.09), transparent 70%),
+        var(--bg);
+      min-height: 100vh;
+    }
+    .skip {
+      position: fixed;
+      left: -9999px;
+      top: 10px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .skip:focus {
+      left: 12px;
+      width: auto;
+      height: auto;
+      overflow: visible;
+      clip-path: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: var(--mint);
+      color: #061410;
+      font-weight: 700;
+      text-decoration: none;
+      z-index: 100;
+    }
+    a { color: var(--mint); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    a:hover { color: #86f2ce; }
+    a:focus-visible { outline: 3px solid #86f2ce; outline-offset: 3px; border-radius: 4px; }
+    .mast {
+      border-bottom: 1px solid var(--line);
+      background: rgba(9, 13, 15, 0.88);
+    }
+    .mast-inner, main, footer {
+      width: min(860px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+    .mast-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px 20px;
+      padding: 16px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-size: 1.08rem;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: #071511;
+      border: 1px solid rgba(88, 219, 176, 0.35);
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+    }
+    nav a:hover { color: var(--ink); background: var(--surface-2); }
+    nav a[aria-current="page"] {
+      color: var(--mint);
+      background: var(--mint-soft);
+      border-color: rgba(88, 219, 176, 0.3);
+    }
+    main { padding: 36px 0 32px; }
+    .doc-header {
+      margin-bottom: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--mint);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+    .muted { color: var(--muted); }
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: clamp(22px, 4vw, 38px);
+    }
+    h2 {
+      font-size: 1.18rem;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+    .doc-card > h2:first-of-type { margin-top: 20px; }
+    p { margin: 0 0 14px; color: #dbe4e7; }
+    p:last-child { margin-bottom: 0; }
+    li { margin: 10px 0; color: #dbe4e7; }
+    strong { font-weight: 650; color: var(--ink); }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 48px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer p { margin: 0; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="index.html">
+        <img src="/workout-for-me.png?v=2" width="32" height="32" alt="" style="display:block;width:32px;height:32px;border-radius:8px;box-shadow:0 0 0 1px rgba(88,219,176,0.3);flex:none;">
+        <span>Workout For Me</span>
+      </a>
+      <nav aria-label="Public information">
+        <a href="index.html">Workout For Me</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="doc-header">
+      <p class="eyebrow">Service &amp; Community Conditions</p>
+      <h1>Terms of Use</h1>
+      <p class="muted">Workout For Me · Effective 2026-11-27</p>
+    </header>
+    <article class="doc-card">
+      <p>Workout For Me is run by Bhuvan Yeturu (sole proprietor) for adults aged 18 and older. By downloading, accessing or using Workout For Me or this website, you agree to these Terms of Use and confirm that you are at least 18 years old (or the legal age of majority in your jurisdiction, if higher). Contact <a href="mailto:workout-for-me-support@googlegroups.com">workout-for-me-support@googlegroups.com</a> about these terms.</p>
+      <h2>Fitness use, assumption of risk and no medical advice</h2>
+      <p>Workout For Me is a general-purpose workout log and camera movement counter — <strong>not</strong> medical advice, physical therapy, rehabilitation, diagnosis, treatment, or professional personal training. Exercise and strength training carry inherent risks of physical injury, strain, property damage or serious harm. By using the app, you voluntarily assume all risks associated with your workouts, equipment, training environment and phone placement.</p>
+      <p>Consult a qualified physician before beginning or changing any exercise program, especially if you have any medical condition, injury or health concern. Stop exercising immediately if you feel pain, dizziness, lightheadedness, chest pain or shortness of breath, and seek medical care. Automated camera counting (beta) depends on phone placement, lighting, clothing, background and visibility, and is provided without any guarantee of accuracy. You are solely responsible for verifying all logged weights, repetitions, hold durations and rest intervals, and for logging or correcting sets manually whenever needed.</p>
+      <h2>Pro purchases, auto-renewal and refunds</h2>
+      <p>Monthly Pro is an auto-renewable subscription. Lifetime Pro is a one-time non-consumable purchase. The App Store displays the applicable localized price and purchase terms before you confirm. Payment is charged to your Apple Account at confirmation. Monthly Pro renews automatically unless canceled at least 24 hours before the end of the current period in Apple Account subscription settings; your Apple Account is charged for renewal within 24 hours prior to the end of the current period. Deleting the app or its local data does not cancel an active subscription.</p>
+      <p>Restore eligible purchases from the paywall. If you purchase Lifetime while holding Monthly, manage and cancel your existing Monthly renewal in Apple Account subscriptions to avoid further recurring charges. Apple exclusively handles payment processing, subscription management, cancellation and refund requests under Apple's terms.</p>
+      <h2>Optional third-party AI services</h2>
+      <p>Live AI Coach requires Pro and an independent third-party AI service or local MCP client that you choose to connect. A connected provider can apply separate provider charges under its own terms and billing policies. Bhuvan Yeturu does not control, endorse or assume responsibility for third-party AI providers, their availability, security, charges or generated responses. AI outputs are probabilistic and can be incomplete, inaccurate or unsuitable for your individual physical condition; they are informational only and never medical or professional coaching advice. Use your own judgment before acting on any AI output.</p>
+      <h2>Private Friends, decentralized relays and community conduct</h2>
+      <p>Private Friends connects people who mutually accept an invitation using on-device cryptographic keys. You are solely responsible for safeguarding your device, keys and encrypted identity backups — lost keys cannot be recovered by Bhuvan Yeturu. Harassment, bullying, threats, hate speech, impersonation, spam, doxxing, unlawful activity, intellectual property infringement, and sexually explicit or non-consensual content are strictly prohibited (zero tolerance).</p>
+      <p>The app applies local text screening and provides Hide, Remove, Block and report controls. Automated screening may miss objectionable content, so use those controls and contact support when needed. To report content, prepare and review the report in the app, then send it to <a href="mailto:workout-for-me-support@googlegroups.com">workout-for-me-support@googlegroups.com</a>. Include the public identifiers, reason and relevant details you choose to provide. Bhuvan Yeturu receives and reviews reports sent through this contact and may take action within operator-controlled services or cooperate with lawful requests. Independent Nostr relays are operated by third parties outside Bhuvan Yeturu's control; removing, blocking or deleting an account restricts future circle sharing and requests relay deletion, but third-party relays or recipients may retain previously shared material.</p>
+      <h2>Privacy, acceptable use and intellectual property</h2>
+      <p>Our <a href="privacy.html">Privacy Policy</a> explains local storage, exports, optional snapshot sharing, ads, provider connections and deletion. You agree not to misuse the app, attempt to bypass paywalls or security controls, reverse engineer except where permitted by law, interfere with relays or services, or use the app unlawfully. All rights, title and interest in Workout For Me (excluding third-party open-source components and your own workout data) remain the property of Bhuvan Yeturu. Open-source notices are available inside the app under Settings.</p>
+      <h2>Disclaimer of warranties</h2>
+      <p>TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, WORKOUT FOR ME, THIS WEBSITE AND ALL FEATURES (INCLUDING CAMERA TRACKING, AI COACH INTEGRATIONS, LOCAL MCP SERVER AND DECENTRALIZED FRIENDS) ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY, AVAILABILITY OR NON-INFRINGEMENT.</p>
+      <h2>Limitation of liability and statutory consumer rights</h2>
+      <p>TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL Bhuvan Yeturu BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, LOSS OF WORKOUT HISTORY, LOSS OF CRYPTOGRAPHIC KEYS, DEVICE DAMAGE OR PERSONAL INJURY ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE APP OR ANY THIRD-PARTY SERVICE (INCLUDING AI PROVIDERS, AD NETWORKS OR NOSTR RELAYS), EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY LAW, Bhuvan Yeturu'S TOTAL CUMULATIVE LIABILITY FOR ALL CLAIMS ARISING FROM OR RELATING TO THE APP OR THESE TERMS SHALL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU ACTUALLY PAID FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM OR (B) FIFTY U.S. DOLLARS (US $50).</p>
+      <p><strong>Non-waivable consumer rights:</strong> Nothing in these Terms excludes, restricts or modifies any consumer guarantee, statutory warranty, right or remedy that cannot lawfully be excluded under applicable law — including under the <strong>UK Consumer Rights Act 2015</strong>, Canadian provincial consumer protection legislation, the <strong>Australian Consumer Law</strong> (Schedule 2 of the Competition and Consumer Act 2010 (Cth)), the <strong>New Zealand Consumer Guarantees Act 1993</strong>, or mandatory US state or local consumer protection statutes. Nothing in these Terms excludes or limits liability for death or personal injury caused by gross negligence or willful misconduct, fraud, or any other liability that cannot lawfully be excluded or limited in your jurisdiction. Where liability for breach of a non-excludable guarantee may be limited by law, liability is limited, at Bhuvan Yeturu's option, to resupplying the services or paying the cost of having the services resupplied.</p>
+      <h2>Indemnification</h2>
+      <p>To the extent permitted by applicable law, you agree to defend, indemnify and hold harmless Bhuvan Yeturu from and against any claims, liabilities, damages, losses and reasonable expenses (including legal fees) arising out of or relating to your violation of these Terms, your misuse of the app, content you share through Private Friends, or your infringement of any third-party right.</p>
+      <h2>App license and Apple terms</h2>
+      <p>Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard Licensed Application End User License Agreement</a> governs your license to the iOS application alongside these Terms. You acknowledge that these Terms are between you and Bhuvan Yeturu only, and not with Apple Inc. ("Apple"). Bhuvan Yeturu, not Apple, is solely responsible for the app and its content. Apple has no obligation to furnish any maintenance, support, warranty or product-liability services for the app. In the event of any failure of the app to conform to any applicable warranty, you may notify Apple for a refund of the purchase price (if any), and to the maximum extent permitted by law Apple has no other warranty obligation. Apple and Apple's subsidiaries are third-party beneficiaries of these Terms and, upon your acceptance, Apple will have the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary.</p>
+      <h2>Governing law, severability and updates</h2>
+      <p>These Terms are governed by the laws of the State of New Jersey, United States of America, without regard to conflict-of-law principles, except where mandatory consumer laws of your country or state of residence apply. If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in full force and effect. Any failure to enforce a right is not a waiver of that right. Bhuvan Yeturu may update these Terms by publishing a revised version on this website with a new effective date; continued use of the app after updated Terms take effect constitutes acceptance of the changes.</p>
+    </article>
+  </main>
+  <footer>
+    <p>Workout For Me is run by Bhuvan Yeturu. Contact <a href="mailto:workout-for-me-support@googlegroups.com">workout-for-me-support@googlegroups.com</a>.</p>
+  </footer>
+</body>
+</html>
