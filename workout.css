@@ -893,7 +893,7 @@ h2 em {
   height: 824px;
 }
 
-/* Pillar 4: BYOK + MCP AI Coach */
+/* Pillar 4: Share Packet + Local MCP AI Coach */
 .coach-modes {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
